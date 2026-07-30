@@ -1,0 +1,11 @@
+# Los modelos NO se versionan en git: pesan cientos de MB y GitHub rechaza
+# archivos de más de 100 MB. Se distribuyen como adjuntos de un release, que es
+# justo el mecanismo pensado para binarios grandes.
+#
+# El archivo se conserva en esta carpeta para poder recalcular su huella o
+# volver a subirlo, pero nunca entra al historial.
+*.task
+*.litertlm
+*.bin
+
+.DS_Store
